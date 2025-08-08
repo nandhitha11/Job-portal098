@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Listings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">JobPortal</a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="job-listing.html">Job Listings</a></li>
+        <li><a href="auth.html">Login/Register</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- Filter Section -->
+    <section class="filters">
+      <select id="category">
+        <option value="">All Categories</option>
+        <option value="IT">IT & Software</option>
+        <option value="Marketing">Marketing</option>
+        <option value="Finance">Finance</option>
+      </select>
+
+      <select id="location">
+        <option value="">All Locations</option>
+        <option value="Remote">Remote</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Bangalore">Bangalore</option>
+      </select>
+
+      <button id="filter-btn">Filter</button>
+    </section>
+
+    <section id="jobs-grid" class="jobs-grid">
+      <div class="job-card">
+        <h3>Web Developer</h3>
+        <p><strong>Company:</strong> CodeCrafters Pvt. Ltd.</p>
+        <p><strong>Location:</strong> Hyderabad, India</p>
+        <p><strong>Salary:</strong> ₹5,50,000 per annum</p>
+        <button class="save-job-btn">Save Job</button>
+        <a href="job-details.html?id=1" class="btn">View Details</a>
+      </div>
+
+      <div class="job-card">
+        <h3>Graphic Designer</h3>
+        <p><strong>Company:</strong> PixelWorks Studio</p>
+        <p><strong>Location:</strong> Pune, India</p>
+        <p><strong>Salary:</strong> ₹4,00,000 per annum</p>
+        <button class="save-job-btn">Save Job</button><br>
+        <a href="job-details.html?id=2" class="btn">View Details</a>
+      </div>
+    </section>
+
+
+    
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
